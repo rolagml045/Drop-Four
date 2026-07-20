@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drop Four — Privacy Policy</title>
+
+    <style>
+        :root {
+            --bg: #eef5ff;
+            --board: #1457a6;
+            --board-dark: #0d3f7a;
+            --red: #e74c3c;
+            --yellow: #f7c843;
+            --text: #24364b;
+            --muted: #65758a;
+            --surface: #ffffff;
+            --line: #d8e4f3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                linear-gradient(135deg, #f7fbff 0%, var(--bg) 100%);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .page {
+            width: 92%;
+            max-width: 920px;
+            margin: 42px auto;
+        }
+
+        .hero {
+            padding: 44px 28px 52px;
+            text-align: center;
+            color: white;
+            background:
+                linear-gradient(145deg, var(--board), var(--board-dark));
+            border-radius: 24px 24px 0 0;
+        }
+
+        .game-board {
+            display: grid;
+            grid-template-columns: repeat(4, 48px);
+            gap: 9px;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .slot {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.18);
+            border: 3px solid rgba(255, 255, 255, 0.42);
+        }
+
+        .slot.red {
+            background: var(--red);
+            border-color: #ffb2aa;
+        }
+
+        .slot.yellow {
+            background: var(--yellow);
+            border-color: #fff0a8;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: 44px;
+        }
+
+        .hero p {
+            margin: 8px 0 0;
+            color: #dbeaff;
+        }
+
+        main {
+            padding: 40px;
+            background: var(--surface);
+            border-radius: 0 0 24px 24px;
+            box-shadow: 0 18px 44px rgba(20, 87, 166, 0.14);
+        }
+
+        .overview {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px;
+            margin-bottom: 36px;
+            background: #f2f7ff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+        }
+
+        .privacy-mark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 54px;
+            height: 54px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: var(--board);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        section {
+            margin-top: 34px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        section:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            color: var(--board-dark);
+            font-size: 23px;
+        }
+
+        h2::before {
+            content: "●";
+            margin-right: 10px;
+            color: var(--red);
+        }
+
+        section:nth-of-type(even) h2::before {
+            color: var(--yellow);
+        }
+
+        p {
+            margin: 8px 0;
+            color: var(--muted);
+        }
+
+        .game-data {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 17px;
+        }
+
+        .data-card {
+            padding: 16px;
+            background: #f8fbff;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+        }
+
+        .data-card strong {
+            color: var(--board-dark);
+        }
+
+        .contact-box {
+            margin-top: 15px;
+            padding: 18px;
+            background: linear-gradient(135deg, #fff6f4, #fffbe7);
+            border-radius: 12px;
+        }
+
+        a {
+            color: var(--board);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 24px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 620px) {
+            .page {
+                margin: 18px auto;
+            }
+
+            .hero {
+                padding: 35px 20px 42px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            main {
+                padding: 25px;
+            }
+
+            .overview {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .game-data {
+                grid-template-columns: 1fr;
+            }
+
+            .game-board {
+                grid-template-columns: repeat(4, 42px);
+            }
+
+            .slot {
+                width: 42px;
+                height: 42px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <header class="hero">
+
+        <div class="game-board">
+            <div class="slot"></div>
+            <div class="slot"></div>
+            <div class="slot"></div>
+            <div class="slot"></div>
+
+            <div class="slot"></div>
+            <div class="slot yellow"></div>
+            <div class="slot"></div>
+            <div class="slot"></div>
+
+            <div class="slot red"></div>
+            <div class="slot yellow"></div>
+            <div class="slot"></div>
+            <div class="slot"></div>
+
+            <div class="slot red"></div>
+            <div class="slot yellow"></div>
+            <div class="slot red"></div>
+            <div class="slot"></div>
+        </div>
+
+        <h1>Drop Four</h1>
+        <p>Privacy Policy</p>
+
+    </header>
+
+    <main>
+
+        <div class="overview">
+            <div class="privacy-mark">✓</div>
+
+            <div>
+                <strong>Designed for private play.</strong><br>
+                Drop Four does not collect, sell, upload, or share personal information.
+            </div>
+        </div>
+
+        <section>
+            <h2>About the Game</h2>
+
+            <p>
+                Drop Four is a turn-based strategy game where players place colored
+                discs into a vertical board.
+            </p>
+
+            <p>
+                The goal is to connect four discs of the same color horizontally,
+                vertically, or diagonally before the opponent does.
+            </p>
+        </section>
+
+        <section>
+            <h2>Information We Collect</h2>
+
+            <p>
+                Drop Four does not collect names, email addresses, phone numbers,
+                account credentials, payment information, or precise location data.
+            </p>
+
+            <p>
+                No registration or sign-in is required to play.
+            </p>
+        </section>
+
+        <section>
+            <h2>Match Information</h2>
+
+            <p>
+                Board positions, player turns, match results, difficulty settings,
+                and related gameplay information are used only to operate the game.
+            </p>
+
+            <div class="game-data">
+                <div class="data-card">
+                    <strong>Local gameplay</strong><br>
+                    Match activity remains on the device.
+                </div>
+
+                <div class="data-card">
+                    <strong>No online profiles</strong><br>
+                    The game does not identify individual players.
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Local Storage</h2>
+
+            <p>
+                The application may store basic preferences or game progress locally
+                on the user's device.
+            </p>
+
+            <p>
+                This information is not transmitted to the developer or stored
+                on an external server.
+            </p>
+        </section>
+
+        <section>
+            <h2>Device Permissions</h2>
+
+            <p>
+                Drop Four does not request access to sensitive device features,
+                including contacts, camera, microphone, location, photos,
+                messages, or personal files.
+            </p>
+        </section>
+
+        <section>
+            <h2>Advertising and Analytics</h2>
+
+            <p>
+                Drop Four does not use advertising networks, behavioral tracking,
+                or analytics services that collect personal information.
+            </p>
+        </section>
+
+        <section>
+            <h2>Children's Privacy</h2>
+
+            <p>
+                Drop Four does not knowingly collect personal information from children
+                or from any other users.
+            </p>
+        </section>
+
+        <section>
+            <h2>Changes to This Policy</h2>
+
+            <p>
+                This Privacy Policy may be updated if the game's features or
+                data-handling practices change.
+            </p>
+
+            <p>
+                The latest version will be published on this page.
+            </p>
+
+            <p>
+                <strong>Last updated:</strong> July 20, 2026
+            </p>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+
+            <p>
+                For questions regarding this Privacy Policy, please contact:
+            </p>
+
+            <div class="contact-box">
+                <strong>Email:</strong>
+                <a href="mailto:rolagml045@gmail.com">
+                    rolagml045@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Drop Four. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
